@@ -1,6 +1,46 @@
 {
   "projects": [
     {
+      "id": 27,
+      "title": "🎮 Vault Runner",
+      "tech": "2.5D Canvas · Vanilla JS · Web Audio · Android",
+      "image": "/img/vault.webp",
+      "desc": "2.5D top-down action in a night cyber-megapolis: car combat, contracts, a garage of 5 vehicle classes and the Digital Focus slow-motion mode. PC and phone layouts, auto-save, Android build for RuStore.",
+      "links": [
+        {
+          "label": "🌐 Demo",
+          "url": "https://dmirii.github.io/Gta0/"
+        },
+        {
+          "label": "🐙 Code",
+          "url": "https://github.com/Dmirii/Gta0",
+          "class": "github"
+        }
+      ],
+      "note": "New game · 2026",
+      "highlight": true
+    },
+    {
+      "id": 28,
+      "title": "🏡 SNT Rodnichok",
+      "tech": "HTML5 · Canvas · Vanilla JS · Web Audio",
+      "image": "/img/rodnichok.webp",
+      "desc": "A humorous dacha-life simulator: a sunny Fun Farm by day, a horror blackout by night. Four seasons, a live village chat, local legends and clue hunting with a flashlight. Fully offline in the browser and on Android.",
+      "links": [
+        {
+          "label": "🌐 Demo",
+          "url": "https://dmirii.github.io/snt_rUdnichok/"
+        },
+        {
+          "label": "🐙 Code",
+          "url": "https://github.com/Dmirii/snt_rUdnichok",
+          "class": "github"
+        }
+      ],
+      "note": "New game · 2026",
+      "highlight": true
+    },
+    {
       "id": 26,
       "title": "🧠 AI Mentor Course",
       "tech": "Python · Streamlit · GigaChat · RAG",
@@ -24,7 +64,7 @@
       "id": 1,
       "title": "🏠 Weekend Smart Home",
       "tech": "IoT · Xiaomi/Aqara · ZigBee · Automation",
-      "image": "/img/smart.webp",
+      "image": "/img/smart.png",
       "desc": "Remote monitoring, heating savings and automatic ventilation for a country house.",
       "links": [
         {

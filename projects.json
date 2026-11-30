@@ -1,6 +1,32 @@
 {
   "projects": [
     {
+      "id": 27,
+      "title": "🎮 Vault Runner",
+      "tech": "Canvas 2.5D · Vanilla JS · Web Audio · Android",
+      "image": "/img/vault.webp",
+      "desc": "2.5D-экшен в ночном кибер-мегаполисе: перестрелки на авто, контракты, гараж из 5 классов машин и режим «Цифрового Фокуса» — замедление времени. Раскладки ПК и телефона, автосохранение, Android-сборка для RuStore.",
+      "links": [
+        { "label": "🌐 Демо", "url": "https://dmirii.github.io/Gta0/" },
+        { "label": "🐙 Код", "url": "https://github.com/Dmirii/Gta0", "class": "github" }
+      ],
+      "note": "Новая игра · 2026",
+      "highlight": true
+    },
+    {
+      "id": 28,
+      "title": "🏡 СНТ «Родничок»",
+      "tech": "HTML5 · Canvas · Vanilla JS · Web Audio",
+      "image": "/img/rodnichok.webp",
+      "desc": "Юмористический симулятор дачной жизни: днём — солнечная «Весёлая ферма», ночью — хоррор-блэкаут «…ДНИЧОК». Четыре сезона, живой дачный чат, легенды и охота за уликами. Работает офлайн в браузере и на Android.",
+      "links": [
+        { "label": "🌐 Демо", "url": "https://dmirii.github.io/snt_rUdnichok/" },
+        { "label": "🐙 Код", "url": "https://github.com/Dmirii/snt_rUdnichok", "class": "github" }
+      ],
+      "note": "Новая игра · 2026",
+      "highlight": true
+    },
+    {
       "id": 26,
       "title": "🧠 AI Mentor Course",
       "tech": "Python · Streamlit · GigaChat · RAG",
@@ -17,7 +43,7 @@
       "id": 1,
       "title": "🏠 Умный дом выходного дня",
       "tech": "IoT · Xiaomi/Aqara · ZigBee · Автоматизация",
-      "image": "/img/smart.webp",
+      "image": "/img/smart.png",
       "desc": "Удалённый контроль, экономия отопления и автоматическая вентиляция дачи.",
       "links": [
         { "label": "📄 Подробнее", "url": "https://pikabu.ru/story/umnyiy_dom_vyikhodnogo_dnya_xiaomi_7690972", "style": "background: #c97e2a;" }
