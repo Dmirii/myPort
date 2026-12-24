@@ -1,6 +1,20 @@
 {
   "projects": [
     {
+      "id": 29,
+      "title": "🧭 Runic Navigator",
+      "tech": "HTML5 · Vanilla JS · WebView · Android",
+      "image": "/img/navigator.webp",
+      "desc": "Author's app built on the Engineering Model of Reality system: a year-state calendar (24 windows of ~15 days), 2-minute diagnostics, the World × You block and a 24-stage reference. Free, offline, no ads or data collection.",
+      "links": [
+        { "label": "🌐 Web version", "url": "https://dmirii.github.io/Runic_Process_Navigator/" },
+        { "label": "📱 RuStore", "url": "https://www.rustore.ru/catalog/app/ru.dimaa.runicnavigator" },
+        { "label": "🐙 Code", "url": "https://github.com/Dmirii/Runic_Process_Navigator", "class": "github" }
+      ],
+      "note": "New app · 2026",
+      "highlight": true
+    },
+    {
       "id": 27,
       "title": "🎮 Vault Runner",
       "tech": "2.5D Canvas · Vanilla JS · Web Audio · Android",
